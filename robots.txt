@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://verifiedgatewayaccounts.shop/sitemap.xml
